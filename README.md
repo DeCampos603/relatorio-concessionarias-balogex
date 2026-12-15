@@ -215,3 +215,9 @@ Os gráficos leem essas variáveis em tempo de execução e se redesenham quando
 *Fonte: SAG — relatórios de consumo e meta de água e energia, UG 160238, 160246, 160304,
 160307, 160321 e 160329. Séries de Jan/2023 a Jul/2026. Documento de trabalho: os achados A1 a A4
 devem ser conferidos contra as faturas originais antes de qualquer providência externa.*
+
+## Autoria e direitos
+
+Desenvolvido por **3º Sgt De Campos**, Aux SALC do Batalhão Central de Manutenção e Suprimento (BCMS).
+
+Todos os direitos reservados. Sistema de uso interno da administração militar: ter acesso ao código não autoriza seu uso, cópia ou distribuição. Veja [LICENSE](LICENSE).
